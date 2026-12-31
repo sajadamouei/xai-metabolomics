@@ -7,6 +7,8 @@ Feature importance rankings obtained from machine learning models can vary depen
 
 The study uses tear metabolomics data from cataract patients with and without dry eye disease, combining classical machine learning, explainable AI, ensemble feature ranking, and statistical modeling.
 
+**[Technical Report (PDF)](docs/ensemble-feature-ranking.pdf)**
+
 ## Methodology
 
 - **Dataset:** 81 observations and 2,861 metabolite features, combining positive and negative ionization metabolomics data.
